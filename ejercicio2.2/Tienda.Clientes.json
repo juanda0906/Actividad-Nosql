@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68cc83b32b70f0e74388e8d7"
+  },
+  "name": "juan",
+  "lastname": "velasco",
+  "age": 19,
+  "email": "juandavelasco@gmail.com",
+  "address": "cali"
+},
+{
+  "_id": {
+    "$oid": "68cc83b32b70f0e74388e8d8"
+  },
+  "name": "ana",
+  "lastname": "perez",
+  "age": 21,
+  "email": "anaPerez@gmail.com",
+  "address": "bogota"
+},
+{
+  "_id": {
+    "$oid": "68cc83b32b70f0e74388e8d9"
+  },
+  "name": "carlos",
+  "lastname": "onofre",
+  "age": 23,
+  "email": "calosofre@gmail.com",
+  "address": "medellin"
+}]

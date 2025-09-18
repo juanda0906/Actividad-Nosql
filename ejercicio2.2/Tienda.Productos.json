@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "68cc844d2b70f0e74388e8dc"
+  },
+  "Arroz": 2.3,
+  "Aceite": 5.5,
+  "Azucar": 2,
+  "Pastas": 3,
+  "Sal": 1.3
+}]
